@@ -1,0 +1,7 @@
+# Environment & Sensitive configs
+.env
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
